@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 git config --global user.name "Your Name" → Set your Git username.
 
 git config --global user.email "you@example.com" → Set your Git email.
@@ -94,4 +95,102 @@ git show <commit_id> → Show details of a commit.
 
 git blame <file> → See who last modified each line.
 
+=======
+git config --global user.name "Your Name" → Set your Git username.
+
+git config --global user.email "you@example.com" → Set your Git email.
+
+git config --list → Show all current Git configurations.
+
+🔹 Repository Initialization
+
+git init → Start a new Git repository in the current folder.
+
+git clone <repo_url> → Copy (clone) a repository from GitHub/GitLab/Bitbucket.
+
+🔹 Basic Workflow
+
+git status → See changes (staged, unstaged, untracked).
+
+git add <file> → Stage a specific file for commit.
+
+git add . → Stage all changes.
+
+git commit -m "message" → Commit staged changes with a message.
+
+git log → Show commit history.
+
+git diff → Show unstaged changes.
+
+git diff --staged → Show staged changes.
+
+🔹 Branching & Merging
+
+git branch → List branches.
+
+git branch <branch_name> → Create a new branch.
+
+git checkout <branch_name> → Switch to a branch.
+
+git switch <branch_name> → (modern alternative) switch branch.
+
+git checkout -b <branch_name> → Create & switch to new branch.
+
+git merge <branch_name> → Merge a branch into current branch.
+
+git rebase <branch_name> → Reapply commits from one branch on top of another.
+
+🔹 Remote Repositories
+
+git remote -v → List remotes.
+
+git remote add origin <repo_url> → Connect local repo to remote.
+
+git push -u origin <branch> → Push branch to remote (first time).
+
+git push → Push changes to remote.
+
+git pull → Fetch & merge changes from remote.
+
+git fetch → Get latest commits from remote but don’t merge.
+
+🔹 Undo & Fix
+
+git reset <file> → Unstage a file.
+
+git checkout -- <file> → Discard local changes (restore file).
+
+git reset --soft HEAD~1 → Undo last commit but keep changes staged.
+
+git reset --hard HEAD~1 → Undo last commit and discard changes.
+
+git revert <commit_id> → Create a new commit that undoes a specific commit.
+
+🔹 Stashing (Save Work Temporarily)
+
+git stash → Save uncommitted changes.
+
+git stash list → See stashes.
+
+git stash apply → Reapply last stash.
+
+git stash pop → Reapply last stash & remove it.
+
+🔹 Collaboration
+
+git pull origin main → Update local main branch.
+
+git push origin feature-branch → Push feature branch.
+
+git merge main → Merge latest main into your branch.
+
+git rebase main → Reapply your commits on top of main.
+
+🔹 Inspection & History
+
+git show <commit_id> → Show details of a commit.
+
+git blame <file> → See who last modified each line.
+
+>>>>>>> 16790a5cedc1989b3f608c007da0f844e86b2e1f
 git shortlog -sn → See commit count by each contributor.
